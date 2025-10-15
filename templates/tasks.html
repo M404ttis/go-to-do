@@ -1,0 +1,5 @@
+{{range .}}
+    {{template "task-item.html" .}}
+{{else}}
+    <p class="empty">No tasks yet. Add one above!</p>
+{{end}}

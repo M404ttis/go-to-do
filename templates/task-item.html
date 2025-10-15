@@ -1,0 +1,11 @@
+<div class="task-item" id="task-{{.ID}}">
+    <input type="checkbox" {{if .Completed}}checked{{end}}
+           hx-put="/tasks/{{.ID}}/toggle"
+           hx-target="#task-{{.ID}}"
+           hx-swap="outerHTML">
+    <span class="{{if .Completed}}completed{{end}}">{{.Title}}</span>
+    <button class="delete-btn"
+            hx-delete="/tasks/{{.ID}}"
+            hx-target="#task-{{.ID}}"
+            hx-swap="outerHTML">×</button>
+</div>
